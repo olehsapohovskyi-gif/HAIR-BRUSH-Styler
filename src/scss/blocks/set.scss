@@ -1,0 +1,28 @@
+.set {
+    padding: 25px;
+
+    &__title {
+        font-size: 25px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 15px;
+        span {
+            color: plum;
+        }
+    }
+    &__img {
+        border-radius: 10px;
+    }
+    &__list {
+        list-style: none;
+        padding: 0;
+    }
+    &__item {
+        font-size: 12px;
+    }
+    &__subtitle {
+        font-size: 20px;
+        font-weight: 500;
+        padding: 10px;
+    }
+}

@@ -1,0 +1,31 @@
+.problems {
+    padding: 15px;
+    background-color: plum;
+    &__title {
+        font-size: 25px;
+        font-weight: 700;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-bottom: 5px;
+        span {
+            color: blueviolet;
+        }
+    }
+    &__img {
+        display: block;
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+        border-radius: 5px;
+        box-shadow: 21px 26px 8px rgba(0, 0, 0, 0.08);
+        
+    }
+    &__text {
+        padding: 10px;
+        text-align: center;
+        font-size: 13px;
+        color: white;
+    }
+
+}

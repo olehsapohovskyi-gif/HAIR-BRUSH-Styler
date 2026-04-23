@@ -1,0 +1,23 @@
+.benefits {
+     background-color: plum;
+     padding: 20px 0;
+     &__wrapper {
+          display: flex;
+          justify-content: space-between;
+          gap: 10px;
+     }
+     &__item {
+          display: flex;
+          gap: 5px;
+          justify-content: center;
+          align-items: center;
+          font-size: 13px;
+          img {
+               width: 30px;
+               height: 30px;
+          }
+          p {
+               text-align: left;
+          }
+     }
+}

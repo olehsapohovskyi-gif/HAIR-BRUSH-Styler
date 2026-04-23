@@ -1,0 +1,14 @@
+@use "./libs/modern-normalize.min.css";
+@use "./base/basic.scss";
+
+// blocks
+@use "./blocks/header.scss";
+@use "./blocks/benefits.scss";
+@use "./blocks/price.scss";
+@use "./blocks/features.scss";
+@use "./blocks/order.scss";
+@use "./blocks/problems.scss";
+@use "./blocks/info.scss";
+@use "./blocks/set.scss";
+@use "./blocks/steps.scss";
+@use "./blocks/form.scss";  
